@@ -1,0 +1,22 @@
+# Bot configuration
+portfolio_source: zerodha   # csv or zerodha
+csv_holdings_path: sample_data/sample_holdings.csv
+csv_default_exchange: NSE
+output_dir: reports
+open_dashboard_after_analysis: true
+open_browser: true
+dashboard_port: 8501
+benchmark_symbol: ^NSEI
+risk_free_rate: 0.06
+currency: INR
+
+# Insight thresholds
+min_profit_percent_strong: 15
+min_loss_percent_alert: -10
+rsi_overbought: 70
+rsi_oversold: 30
+volume_spike_multiplier: 1.5
+
+# Scheduler
+schedule_time: "09:30"
+timezone: "Asia/Kolkata"
